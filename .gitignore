@@ -1,0 +1,4 @@
+# Traffic captures (they hold online IDs and room messages)
+*.jsonl
+__pycache__/
+*.pyc
