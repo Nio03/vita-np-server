@@ -1,5 +1,8 @@
 # vita-np-server
 
+[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+
 A small NP Matching2 room server for [Vita3K](https://github.com/Vita3K/Vita3K). With it, PS Vita
 games that pair players through Matching2 rooms can find each other again, years after Sony's
 servers went away.
